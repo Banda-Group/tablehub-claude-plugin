@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tablehub": {
+      "type": "http",
+      "url": "https://api.tablehub.nl/mcp"
+    }
+  }
+}

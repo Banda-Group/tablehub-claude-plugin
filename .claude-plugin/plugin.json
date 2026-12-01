@@ -1,0 +1,9 @@
+{
+  "name": "tablehub",
+  "version": "1.1.0",
+  "description": "Ask Claude about your association on TableHub: the agenda, meetings and minutes, members, committees, your todos and your own finances. Sign up for activities and meetings. Claude only sees what you can see in the TableHub portal yourself.",
+  "author": { "name": "Banda Works", "email": "hallo@tablehub.nl", "url": "https://www.tablehub.nl" },
+  "homepage": "https://www.tablehub.nl",
+  "license": "Proprietary",
+  "keywords": ["association", "vereniging", "members", "agenda", "minutes", "notulen", "round table"]
+}
